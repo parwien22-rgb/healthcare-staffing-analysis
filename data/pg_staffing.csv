@@ -1,0 +1,16 @@
+Date,Shift,Planned_Staff,Present_Staff,Patients,Workload
+2025-08-01,Day,8,8,12,Medium
+2025-08-01,Evening,6,5,14,High
+2025-08-01,Night,3,3,10,Low
+2025-08-02,Day,8,7,13,High
+2025-08-02,Evening,6,6,15,High
+2025-08-02,Night,3,2,11,High
+2025-08-03,Day,8,8,12,Medium
+2025-08-03,Evening,6,5,16,High
+2025-08-03,Night,3,3,9,Low
+2025-08-04,Day,8,7,14,High
+2025-08-04,Evening,6,6,15,High
+2025-08-04,Night,3,3,10,Low
+2025-08-05,Day,8,8,11,Medium
+2025-08-05,Evening,6,5,17,High
+2025-08-05,Night,3,2,12,High
